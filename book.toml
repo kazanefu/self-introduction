@@ -1,0 +1,7 @@
+[book]
+title = "Kazane 自己紹介"
+authors = ["kazanefu"]
+language = "jp"
+
+[build]
+build-dir = "docs"
